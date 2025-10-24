@@ -1,0 +1,14 @@
+
+.footer_container{
+
+    display: flex;
+    justify-content: center;
+    background-color: #70B2B2;
+    position: fixed;
+    bottom: 0;
+    left:0;
+    right:0;
+    height:60px;
+    align-items: center;
+    justify-content: center;
+}
